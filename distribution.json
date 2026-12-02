@@ -1,0 +1,169 @@
+{
+  "version": "1.0.0",
+  "rss": "",
+  "discord": {
+    "clientId": "",
+    "smallImageText": "",
+    "smallImageKey": ""
+  },
+  "servers": [
+    {
+      "id": "mcfeka-26-3",
+      "name": "MCFEKA 26.3",
+      "description": "Servidor Fabric 26.3 con Iris Shaders",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "pendiente-ip.ejemplo.com:25565",
+      "minecraftVersion": "26.3",
+      "discord": {
+        "shortId": "MCFEKA",
+        "largeImageText": "MCFEKA 26.3",
+        "largeImageKey": ""
+      },
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": [
+        {
+          "id": "architectury-fabric-22.1.7:26.3",
+          "name": "architectury-fabric-22.1.7",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 652866,
+            "MD5": "3a28bc539c3cc0311c0afa98d929e56a",
+            "url": "https://TU-URL-DE-HOSTING/mods/architectury-fabric-22.1.7.jar"
+          }
+        },
+        {
+          "id": "a_good_place-26.3-1.3.9-fabric:26.3",
+          "name": "a_good_place-26.3-1.3.9-fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 91903,
+            "MD5": "b2e5d3a26b8e83206d9fe1275bd86279",
+            "url": "https://TU-URL-DE-HOSTING/mods/a_good_place-26.3-1.3.9-fabric.jar"
+          }
+        },
+        {
+          "id": "bobby-5.2.16+mc26.3:26.3",
+          "name": "bobby-5.2.16+mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 867268,
+            "MD5": "f13def9eeac958aba5ae762283e9defd",
+            "url": "https://TU-URL-DE-HOSTING/mods/bobby-5.2.16%2Bmc26.3.jar"
+          }
+        },
+        {
+          "id": "dynamicsurroundings-fabric-26.3-5.2.0:26.3",
+          "name": "dynamicsurroundings-fabric-26.3-5.2.0",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 16492062,
+            "MD5": "805406013fdc14c7d608adc4d6338b96",
+            "url": "https://TU-URL-DE-HOSTING/mods/dynamicsurroundings-fabric-26.3-5.2.0.jar"
+          }
+        },
+        {
+          "id": "fabric-api-0.167.0-26.3:26.3",
+          "name": "fabric-api-0.167.0-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1849354,
+            "MD5": "5e73c7869ab43b0b96ec055f0702972e",
+            "url": "https://TU-URL-DE-HOSTING/mods/fabric-api-0.167.0-26.3.jar"
+          }
+        },
+        {
+          "id": "fwa-26.3-1.3.12:26.3",
+          "name": "fwa-26.3-1.3.12",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 223260,
+            "MD5": "07fddc69b522a82ee8edf73b6cea7095",
+            "url": "https://TU-URL-DE-HOSTING/mods/fwa-26.3-1.3.12.jar"
+          }
+        },
+        {
+          "id": "iris-fabric-1.11.7+mc26.3:26.3",
+          "name": "iris-fabric-1.11.7+mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2850938,
+            "MD5": "6e390346ffb4f04e670d7f0ffc04887f",
+            "url": "https://TU-URL-DE-HOSTING/mods/iris-fabric-1.11.7%2Bmc26.3.jar"
+          }
+        },
+        {
+          "id": "journeymap-fabric-26.3-6.0.11:26.3",
+          "name": "journeymap-fabric-26.3-6.0.11",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 4390864,
+            "MD5": "d9ec5065b734b0e0e6e4310693217a19",
+            "url": "https://TU-URL-DE-HOSTING/mods/journeymap-fabric-26.3-6.0.11.jar"
+          }
+        },
+        {
+          "id": "Mo-Bends-Mod-Fabric-26.3:26.3",
+          "name": "Mo-Bends-Mod-Fabric-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1829590,
+            "MD5": "a3beb182f06c13101a0970df7150c15b",
+            "url": "https://TU-URL-DE-HOSTING/mods/Mo-Bends-Mod-Fabric-26.3.jar"
+          }
+        },
+        {
+          "id": "skinlayers3d-fabric-1.11.4-mc26.3:26.3",
+          "name": "skinlayers3d-fabric-1.11.4-mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1892299,
+            "MD5": "5d945de18a641031110acf84c578a513",
+            "url": "https://TU-URL-DE-HOSTING/mods/skinlayers3d-fabric-1.11.4-mc26.3.jar"
+          }
+        },
+        {
+          "id": "sodium-fabric-0.9.2+mc26.3:26.3",
+          "name": "sodium-fabric-0.9.2+mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1908068,
+            "MD5": "cdb88a33f405f700021f24274e2ab852",
+            "url": "https://TU-URL-DE-HOSTING/mods/sodium-fabric-0.9.2%2Bmc26.3.jar"
+          }
+        },
+        {
+          "id": "voicechat-fabric-2.6.25+26.3:26.3",
+          "name": "voicechat-fabric-2.6.25+26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 5614066,
+            "MD5": "a96d995ccf449efd315dc89befd2b08e",
+            "url": "https://TU-URL-DE-HOSTING/mods/voicechat-fabric-2.6.25%2B26.3.jar"
+          }
+        },
+        {
+          "id": "wakes-0.7.3+26.3:26.3",
+          "name": "wakes-0.7.3+26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 292134,
+            "MD5": "31a732b95afd3a78de1f8171d69ea219",
+            "url": "https://TU-URL-DE-HOSTING/mods/wakes-0.7.3%2B26.3.jar"
+          }
+        },
+        {
+          "id": "waveycapes-fabric-1.11.3-mc26.3:26.3",
+          "name": "waveycapes-fabric-1.11.3-mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1764922,
+            "MD5": "20470d32a938af01bd999ba04211e537",
+            "url": "https://TU-URL-DE-HOSTING/mods/waveycapes-fabric-1.11.3-mc26.3.jar"
+          }
+        }
+      ]
+    }
+  ]
+}
