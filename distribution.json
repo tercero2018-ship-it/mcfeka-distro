@@ -13,7 +13,7 @@
       "description": "Servidor Fabric 26.3 con Iris Shaders",
       "icon": "",
       "version": "1.0.0",
-      "address": "pendiente-ip.ejemplo.com:25565",
+      "address": "localhost:25565",
       "minecraftVersion": "26.3",
       "discord": {
         "shortId": "MCFEKA",
@@ -23,6 +23,24 @@
       "mainServer": true,
       "autoconnect": true,
       "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1-26.3",
+          "name": "Fabric",
+          "type": "Fabric",
+          "version": "0.20.1-26.3",
+          "submodules": [
+            {
+              "id": "net.fabricmc:fabric-loader:0.20.1",
+              "name": "Fabric Loader",
+              "type": "FabricMod",
+              "artifact": {
+                "size": 1988880,
+                "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+                "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fabric-loader-0.20.1.jar"
+              }
+            }
+          ]
+        },
         {
           "id": "architectury-fabric-22.1.7:26.3",
           "name": "architectury-fabric-22.1.7",
@@ -71,16 +89,6 @@
             "size": 1849354,
             "MD5": "5e73c7869ab43b0b96ec055f0702972e",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fabric-api-0.167.0-26.3.jar"
-          }
-        },
-        {
-          "id": "fabric-loader-0.20.1:26.3",
-          "name": "fabric-loader-0.20.1",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1988880,
-            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fabric-loader-0.20.1.jar"
           }
         },
         {
