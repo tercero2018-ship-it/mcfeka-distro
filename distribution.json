@@ -15,6 +15,10 @@
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.3",
+      "javaOptions": {
+        "suggestedMajor": 25,
+        "supported": ">=25.x"
+      },
       "discord": {
         "shortId": "MCFEKA",
         "largeImageText": "MCFEKA 26.3",
