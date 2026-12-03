@@ -45,7 +45,7 @@
               }
             },
             {
-              "id": "net.fabricmc:fabric-loader-version-manifest:0.20.1-26.3",
+              "id": "fabric-loader-version-manifest-0.20.1-26.3",
               "name": "Fabric Version Manifest",
               "type": "VersionManifest",
               "artifact": {
