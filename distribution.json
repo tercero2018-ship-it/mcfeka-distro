@@ -24,7 +24,7 @@
       "autoconnect": true,
       "modules": [
         {
-          "id": "net.fabricmc:fabric-loader:0.20.1-26.3",
+          "id": "fabric-loader-version-manifest-0.20.1-26.3",
           "name": "Fabric",
           "type": "Fabric",
           "version": "0.20.1-26.3",
