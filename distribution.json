@@ -33,7 +33,7 @@
             "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fabric-loader-0.20.1.jar"
           },
-          "submodules": [
+          "subModules": [
             {
               "id": "net.fabricmc:fabric-loader:0.20.1",
               "name": "Fabric Loader",
