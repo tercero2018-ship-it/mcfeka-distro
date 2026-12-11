@@ -13,7 +13,7 @@
       "description": "Servidor Fabric 26.3 con Iris Shaders",
       "icon": "",
       "version": "1.0.0",
-      "address": "localhost:25565",
+      "address": "103.195.100.57:25608",
       "minecraftVersion": "26.3",
       "javaOptions": {
         "suggestedMajor": 25,
