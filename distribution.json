@@ -91,16 +91,6 @@
           }
         },
         {
-          "id": "alexsmobs-2.3.0-fabric+26.3:26.3",
-          "name": "alexsmobs-2.3.0-fabric+26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 27824441,
-            "MD5": "72edb458c1dd3ebd2359e94898530bf7",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/alexsmobs-2.3.0-fabric%2B26.3.jar"
-          }
-        },
-        {
           "id": "architectury-fabric-22.1.7:26.3",
           "name": "architectury-fabric-22.1.7",
           "type": "FabricMod",
