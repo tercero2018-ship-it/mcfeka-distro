@@ -201,6 +201,16 @@
           }
         },
         {
+          "id": "carryon-fabric-26.3-2.12.2:26.3",
+          "name": "carryon-fabric-26.3-2.12.2",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 380139,
+            "MD5": "c84d1c5a14a85618111e8c49e3c1764b",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/carryon-fabric-26.3-2.12.2.jar"
+          }
+        },
+        {
           "id": "chaosgravestone-fabric-26.3-1.1.0:26.3",
           "name": "chaosgravestone-fabric-26.3-1.1.0",
           "type": "FabricMod",
@@ -488,6 +498,26 @@
             "size": 1495813,
             "MD5": "96d1c9b32b0cdfa4b096a72329c6e23b",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/PlayerAnimationLibMerged-1.3.0-mc.26.x.jar"
+          }
+        },
+        {
+          "id": "playerrevive-fabric-2.1.3-26.3:26.3",
+          "name": "playerrevive-fabric-2.1.3-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 5320165,
+            "MD5": "1c8065665cbe98f4f2d9837b8eae5f60",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/playerrevive-fabric-2.1.3-26.3.jar"
+          }
+        },
+        {
+          "id": "PleasureCraft-Mod-Fabric-26.3:26.3",
+          "name": "PleasureCraft-Mod-Fabric-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 12753520,
+            "MD5": "5eaa56ba279f250d5799d37f47307625",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/PleasureCraft-Mod-Fabric-26.3.jar"
           }
         },
         {
