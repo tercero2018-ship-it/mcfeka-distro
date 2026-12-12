@@ -91,16 +91,6 @@
           }
         },
         {
-          "id": "alexsmobs-2.3.0-fabric+26.3:26.3",
-          "name": "alexsmobs-2.3.0-fabric+26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 27824441,
-            "MD5": "72edb458c1dd3ebd2359e94898530bf7",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/alexsmobs-2.3.0-fabric%2B26.3.jar"
-          }
-        },
-        {
           "id": "architectury-fabric-22.1.7:26.3",
           "name": "architectury-fabric-22.1.7",
           "type": "FabricMod",
@@ -498,16 +488,6 @@
             "size": 1495813,
             "MD5": "96d1c9b32b0cdfa4b096a72329c6e23b",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/PlayerAnimationLibMerged-1.3.0-mc.26.x.jar"
-          }
-        },
-        {
-          "id": "playerrevive-fabric-2.1.3-26.3:26.3",
-          "name": "playerrevive-fabric-2.1.3-26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 5320165,
-            "MD5": "1c8065665cbe98f4f2d9837b8eae5f60",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/playerrevive-fabric-2.1.3-26.3.jar"
           }
         },
         {
