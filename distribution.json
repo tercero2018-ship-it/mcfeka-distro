@@ -101,6 +101,16 @@
           }
         },
         {
+          "id": "areaprotection-1.0.0+26.3:26.3",
+          "name": "areaprotection-1.0.0+26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 253399,
+            "MD5": "fd79dd1853ee8955a53f4db78a9800a6",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/areaprotection-1.0.0%2B26.3.jar"
+          }
+        },
+        {
           "id": "armor_model_api-fabric-1.1.2+26.3:26.3",
           "name": "armor_model_api-fabric-1.1.2+26.3",
           "type": "FabricMod",
