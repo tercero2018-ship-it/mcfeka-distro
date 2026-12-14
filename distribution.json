@@ -101,6 +101,16 @@
           }
         },
         {
+          "id": "appleskin-fabric-mc26.3-3.0.10:26.3",
+          "name": "appleskin-fabric-mc26.3-3.0.10",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 180194,
+            "MD5": "8e1c81bffa2830438600f52d15e251ed",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/appleskin-fabric-mc26.3-3.0.10.jar"
+          }
+        },
+        {
           "id": "architectury-fabric-22.1.7:26.3",
           "name": "architectury-fabric-22.1.7",
           "type": "FabricMod",
@@ -371,13 +381,13 @@
           }
         },
         {
-          "id": "fabric-api-0.167.0-26.3:26.3",
-          "name": "fabric-api-0.167.0-26.3",
+          "id": "fabric-api-0.169.4+26.3:26.3",
+          "name": "fabric-api-0.169.4+26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 1849354,
-            "MD5": "5e73c7869ab43b0b96ec055f0702972e",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fabric-api-0.167.0-26.3.jar"
+            "size": 1831392,
+            "MD5": "6615fe11885a8a42f2e7396f0f8d49f8",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fabric-api-0.169.4%2B26.3.jar"
           }
         },
         {
