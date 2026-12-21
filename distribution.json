@@ -81,13 +81,23 @@
           }
         },
         {
-          "id": "alexsmobs-2.3.0-fabric+26.3:26.3",
-          "name": "alexsmobs-2.3.0-fabric+26.3",
+          "id": "alexsmobs-2.3.0-fabric-26.3:26.3",
+          "name": "alexsmobs-2.3.0-fabric-26.3",
           "type": "FabricMod",
           "artifact": {
             "size": 27824441,
             "MD5": "72edb458c1dd3ebd2359e94898530bf7",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/alexsmobs-2.3.0-fabric%2B26.3.jar"
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/alexsmobs-2.3.0-fabric-26.3.jar"
+          }
+        },
+        {
+          "id": "anthropophagy-fabric-26.3-r1:26.3",
+          "name": "anthropophagy-fabric-26.3-r1",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 212084,
+            "MD5": "9bc9f61aab33c7a204f3f18824d7ef4f",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/anthropophagy-fabric-26.3-r1.jar"
           }
         },
         {
@@ -111,16 +121,6 @@
           }
         },
         {
-          "id": "areaprotection-1.0.0+26.3:26.3",
-          "name": "areaprotection-1.0.0+26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 253399,
-            "MD5": "fd79dd1853ee8955a53f4db78a9800a6",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/areaprotection-1.0.0%2B26.3.jar"
-          }
-        },
-        {
           "id": "armor_model_api-fabric-1.1.2+26.3:26.3",
           "name": "armor_model_api-fabric-1.1.2+26.3",
           "type": "FabricMod",
@@ -128,36 +128,6 @@
             "size": 101021,
             "MD5": "d6a586d37c6552d8cdb74dccd515aed6",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/armor_model_api-fabric-1.1.2%2B26.3.jar"
-          }
-        },
-        {
-          "id": "armoroftheages-fabric-26.3-1.8.0:26.3",
-          "name": "armoroftheages-fabric-26.3-1.8.0",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 555270,
-            "MD5": "ae9d319b35e5c044e75538ec2a0dace7",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/armoroftheages-fabric-26.3-1.8.0.jar"
-          }
-        },
-        {
-          "id": "armory-fabric-1.5.3+26.3:26.3",
-          "name": "armory-fabric-1.5.3+26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 697339,
-            "MD5": "c1dab8def77e524106ad615f76f68677",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/armory-fabric-1.5.3%2B26.3.jar"
-          }
-        },
-        {
-          "id": "ATi Structures Vanilla V1.4.7 (26.3):26.3",
-          "name": "ATi Structures Vanilla V1.4.7 (26.3)",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 7864716,
-            "MD5": "c9474a817a4ba67f313c71c6f64a4f2a",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ATi%20Structures%20Vanilla%20V1.4.7%20(26.3).jar"
           }
         },
         {
@@ -191,33 +161,43 @@
           }
         },
         {
-          "id": "BiomesOPlenty-fabric-26.3-26.3.0.0.7:26.3",
-          "name": "BiomesOPlenty-fabric-26.3-26.3.0.0.7",
+          "id": "bettercombat-fabric-3.2.2+26.3:26.3",
+          "name": "bettercombat-fabric-3.2.2+26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 23090044,
-            "MD5": "3cf23561b290f2c3818aa8cabd7e2491",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/BiomesOPlenty-fabric-26.3-26.3.0.0.7.jar"
+            "size": 931245,
+            "MD5": "85ca794996f4599a9843623f2ac2ffce",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/bettercombat-fabric-3.2.2%2B26.3.jar"
           }
         },
         {
-          "id": "bobby-5.2.16+mc26.3:26.3",
-          "name": "bobby-5.2.16+mc26.3",
+          "id": "bosses_of_mass_destruction-26.3-fabric-1.3.0:26.3",
+          "name": "bosses_of_mass_destruction-26.3-fabric-1.3.0",
           "type": "FabricMod",
           "artifact": {
-            "size": 867268,
-            "MD5": "f13def9eeac958aba5ae762283e9defd",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/bobby-5.2.16%2Bmc26.3.jar"
+            "size": 1922441,
+            "MD5": "54efe552e659d4e4ad37331958013b24",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/bosses_of_mass_destruction-26.3-fabric-1.3.0.jar"
           }
         },
         {
-          "id": "carryon-fabric-26.3-2.12.2:26.3",
-          "name": "carryon-fabric-26.3-2.12.2",
+          "id": "bundle-api-fabric-5.0.0+26.3:26.3",
+          "name": "bundle-api-fabric-5.0.0+26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 380139,
-            "MD5": "c84d1c5a14a85618111e8c49e3c1764b",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/carryon-fabric-26.3-2.12.2.jar"
+            "size": 110433,
+            "MD5": "d034d509645868295d7713d61dc2ad5c",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/bundle-api-fabric-5.0.0%2B26.3.jar"
+          }
+        },
+        {
+          "id": "carryon-fabric-26.3-2.12.3:26.3",
+          "name": "carryon-fabric-26.3-2.12.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 382567,
+            "MD5": "73ba5812138a3fe67d94c9519c14f201",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/carryon-fabric-26.3-2.12.3.jar"
           }
         },
         {
@@ -231,23 +211,33 @@
           }
         },
         {
-          "id": "chisel-fabric-2.2.1+mc26.3:26.3",
-          "name": "chisel-fabric-2.2.1+mc26.3",
+          "id": "ChaosGravestone-TravelersBackpack-Compat-1.0.0+1.26.3:26.3",
+          "name": "ChaosGravestone-TravelersBackpack-Compat-1.0.0+1.26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 8319293,
-            "MD5": "69882824448d68f6fd92d6fc5d48b185",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/chisel-fabric-2.2.1%2Bmc26.3.jar"
+            "size": 4051,
+            "MD5": "dd969b80e47d2bd9b9731d0c962398a5",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ChaosGravestone-TravelersBackpack-Compat-1.0.0%2B1.26.3.jar"
           }
         },
         {
-          "id": "cloth-config-fabric-26.3.161:26.3",
-          "name": "cloth-config-fabric-26.3.161",
+          "id": "chococraft-26.3-fabric-0.18.0:26.3",
+          "name": "chococraft-26.3-fabric-0.18.0",
           "type": "FabricMod",
           "artifact": {
-            "size": 1135028,
-            "MD5": "1dfa0aa1f52b410c86675b6eaefda525",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/cloth-config-fabric-26.3.161.jar"
+            "size": 757738,
+            "MD5": "87d671c4b090cfda889aef166445093c",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/chococraft-26.3-fabric-0.18.0.jar"
+          }
+        },
+        {
+          "id": "cloth-config-fabric-26.3.172:26.3",
+          "name": "cloth-config-fabric-26.3.172",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1135848,
+            "MD5": "308f1a41c787994dc556e8c0565358f5",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/cloth-config-fabric-26.3.172.jar"
           }
         },
         {
@@ -261,33 +251,23 @@
           }
         },
         {
-          "id": "collective-26.3.0-8.92:26.3",
-          "name": "collective-26.3.0-8.92",
+          "id": "collective-26.3.0-9.6:26.3",
+          "name": "collective-26.3.0-9.6",
           "type": "FabricMod",
           "artifact": {
-            "size": 1734035,
-            "MD5": "9c7ed6362a3135577e6f2ac11543c95a",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/collective-26.3.0-8.92.jar"
+            "size": 1835868,
+            "MD5": "a9abd8140ef7605cac5037fa098b522c",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/collective-26.3.0-9.6.jar"
           }
         },
         {
-          "id": "continuity-3.0.1+26.3:26.3",
-          "name": "continuity-3.0.1+26.3",
+          "id": "connectedglass-1.1.14a-fabric-mc26.3:26.3",
+          "name": "connectedglass-1.1.14a-fabric-mc26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 1002033,
-            "MD5": "fc9ba23f0b9a2ff6ed2c8e906091a0ab",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/continuity-3.0.1%2B26.3.jar"
-          }
-        },
-        {
-          "id": "cookingforblockheads-fabric-26.3-26.3.0.4:26.3",
-          "name": "cookingforblockheads-fabric-26.3-26.3.0.4",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1739932,
-            "MD5": "b7cd619ff3b952a7bacc3a8d979ed34d",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/cookingforblockheads-fabric-26.3-26.3.0.4.jar"
+            "size": 857191,
+            "MD5": "c9904d65962583cf2b9c8271dc621ed7",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/connectedglass-1.1.14a-fabric-mc26.3.jar"
           }
         },
         {
@@ -301,6 +281,16 @@
           }
         },
         {
+          "id": "Creeper-Overhaul-Mod-Fabric-26.3:26.3",
+          "name": "Creeper-Overhaul-Mod-Fabric-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1149710,
+            "MD5": "54665c6f27db0ab7f6030d2219a3aa0a",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/Creeper-Overhaul-Mod-Fabric-26.3.jar"
+          }
+        },
+        {
           "id": "croptopia-fabric-26.3-4.3.2:26.3",
           "name": "croptopia-fabric-26.3-4.3.2",
           "type": "FabricMod",
@@ -311,23 +301,23 @@
           }
         },
         {
-          "id": "cryonicconfig-fabric-1.0.0+mc26.3:26.3",
-          "name": "cryonicconfig-fabric-1.0.0+mc26.3",
+          "id": "cultivaria-26.3-fabric-4.3.0-26.3:26.3",
+          "name": "cultivaria-26.3-fabric-4.3.0-26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 20263,
-            "MD5": "6df2badc5f693ef5ea443e5b1a9e1091",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/cryonicconfig-fabric-1.0.0%2Bmc26.3.jar"
+            "size": 5668081,
+            "MD5": "5d435284bc2fe97f082f9c5b4d6d0dbd",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/cultivaria-26.3-fabric-4.3.0-26.3.jar"
           }
         },
         {
-          "id": "decocraft-4.0.0-26.3-fabric:26.3",
-          "name": "decocraft-4.0.0-26.3-fabric",
+          "id": "decocraft-4.0.6-26.3-fabric:26.3",
+          "name": "decocraft-4.0.6-26.3-fabric",
           "type": "FabricMod",
           "artifact": {
-            "size": 17940831,
-            "MD5": "c51ffe3896f2ca603fb110ea83d9dbe4",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/decocraft-4.0.0-26.3-fabric.jar"
+            "size": 17975465,
+            "MD5": "472ad9dc67e1aaaee886e00237d72a37",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/decocraft-4.0.6-26.3-fabric.jar"
           }
         },
         {
@@ -351,6 +341,36 @@
           }
         },
         {
+          "id": "eating-animation-fork-26.3-6.0.1:26.3",
+          "name": "eating-animation-fork-26.3-6.0.1",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1100483,
+            "MD5": "7b20c00241f2cbed5d8f4f2edf831419",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/eating-animation-fork-26.3-6.0.1.jar"
+          }
+        },
+        {
+          "id": "Ecologics-NeoFab-26.3-2.7.5:26.3",
+          "name": "Ecologics-NeoFab-26.3-2.7.5",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2250010,
+            "MD5": "1ac53e1e7444efcf1d461123e6fdf60f",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/Ecologics-NeoFab-26.3-2.7.5.jar"
+          }
+        },
+        {
+          "id": "eg_particle_interactions-0.10.5+26.3-fabric:26.3",
+          "name": "eg_particle_interactions-0.10.5+26.3-fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 998540,
+            "MD5": "d8ae80eaa3d6f832131cfa0050ac03d9",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/eg_particle_interactions-0.10.5%2B26.3-fabric.jar"
+          }
+        },
+        {
           "id": "elevatorid-fabric-26.3-1.16.6:26.3",
           "name": "elevatorid-fabric-26.3-1.16.6",
           "type": "FabricMod",
@@ -371,23 +391,43 @@
           }
         },
         {
-          "id": "ExplorersCompass-26.3-2.5.2-fabric:26.3",
-          "name": "ExplorersCompass-26.3-2.5.2-fabric",
+          "id": "Explorify-v1.6.6.mod:26.3",
+          "name": "Explorify-v1.6.6.mod",
           "type": "FabricMod",
           "artifact": {
-            "size": 178009,
-            "MD5": "19be5666f396adc25c2311a201006f5e",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ExplorersCompass-26.3-2.5.2-fabric.jar"
+            "size": 775401,
+            "MD5": "a632ae71a26220c52cb86ca5f8ce9281",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/Explorify-v1.6.6.mod.jar"
           }
         },
         {
-          "id": "fabric-api-0.169.4+26.3:26.3",
-          "name": "fabric-api-0.169.4+26.3",
+          "id": "EyesInTheDarkness-1.12.0-26.3-fix2:26.3",
+          "name": "EyesInTheDarkness-1.12.0-26.3-fix2",
           "type": "FabricMod",
           "artifact": {
-            "size": 1831392,
-            "MD5": "6615fe11885a8a42f2e7396f0f8d49f8",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fabric-api-0.169.4%2B26.3.jar"
+            "size": 271707,
+            "MD5": "5faffb10c4888881f2c281f1f33fcd10",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/EyesInTheDarkness-1.12.0-26.3-fix2.jar"
+          }
+        },
+        {
+          "id": "fabric-api-0.170.0-26.3:26.3",
+          "name": "fabric-api-0.170.0-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1838256,
+            "MD5": "7d8d3e2ef05d09b6e41ca2c5367c6c62",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fabric-api-0.170.0-26.3.jar"
+          }
+        },
+        {
+          "id": "fallingleaves-2.0.9-26.3:26.3",
+          "name": "fallingleaves-2.0.9-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 181763,
+            "MD5": "9f0689e3d6b38419c4d1a288efa9b3f6",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fallingleaves-2.0.9-26.3.jar"
           }
         },
         {
@@ -398,6 +438,26 @@
             "size": 609574,
             "MD5": "a16f7b8b0f57d3f2fb2fb9d4adab070c",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar"
+          }
+        },
+        {
+          "id": "friendsandfoes-fabric-5.0.9-mc26.3:26.3",
+          "name": "friendsandfoes-fabric-5.0.9-mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 4441771,
+            "MD5": "b62cc7942c5af68cfefd759bd4894980",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/friendsandfoes-fabric-5.0.9-mc26.3.jar"
+          }
+        },
+        {
+          "id": "fusion-1.3.18-fabric-mc26.3:26.3",
+          "name": "fusion-1.3.18-fabric-mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 959398,
+            "MD5": "d8d92c58ed9c6a6dca213811ee6bee98",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/fusion-1.3.18-fabric-mc26.3.jar"
           }
         },
         {
@@ -421,13 +481,23 @@
           }
         },
         {
-          "id": "GlitchCore-fabric-26.3-26.3.0.0.5:26.3",
-          "name": "GlitchCore-fabric-26.3-26.3.0.0.5",
+          "id": "Highlighter-26.3-fabric-1.2.3:26.3",
+          "name": "Highlighter-26.3-fabric-1.2.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 339788,
-            "MD5": "298d2a20d0f2d9555951c5cce87c2003",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/GlitchCore-fabric-26.3-26.3.0.0.5.jar"
+            "size": 29418,
+            "MD5": "4a86da0d8c5ddce0b2c1d569de984684",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/Highlighter-26.3-fabric-1.2.3.jar"
+          }
+        },
+        {
+          "id": "IceAndFire-Fabric-26.3-1.0.13-beta:26.3",
+          "name": "IceAndFire-Fabric-26.3-1.0.13-beta",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 28708519,
+            "MD5": "8adf7fccd5e1c08b2fa9e538be55773b",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/IceAndFire-Fabric-26.3-1.0.13-beta.jar"
           }
         },
         {
@@ -441,13 +511,23 @@
           }
         },
         {
-          "id": "iris-fabric-1.11.7+mc26.3:26.3",
-          "name": "iris-fabric-1.11.7+mc26.3",
+          "id": "iris-fabric-1.12.3+mc26.3:26.3",
+          "name": "iris-fabric-1.12.3+mc26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 2850938,
-            "MD5": "6e390346ffb4f04e670d7f0ffc04887f",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/iris-fabric-1.11.7%2Bmc26.3.jar"
+            "size": 3233440,
+            "MD5": "59408305f4934ac4ee302babfd714a16",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/iris-fabric-1.12.3%2Bmc26.3.jar"
+          }
+        },
+        {
+          "id": "ItemsDisplayed - v1.3-26.3:26.3",
+          "name": "ItemsDisplayed - v1.3-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 517894,
+            "MD5": "0e639c2278bf204166abb570bdc46a53",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ItemsDisplayed%20-%20v1.3-26.3.jar"
           }
         },
         {
@@ -491,6 +571,36 @@
           }
         },
         {
+          "id": "Jump-Over-Fences-1.14.1-MC26.3-Fabric:26.3",
+          "name": "Jump-Over-Fences-1.14.1-MC26.3-Fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 40130,
+            "MD5": "4005f496ea83fb125180a091e9af20e6",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/Jump-Over-Fences-1.14.1-MC26.3-Fabric.jar"
+          }
+        },
+        {
+          "id": "lambdynamiclights-4.13.1-26.3:26.3",
+          "name": "lambdynamiclights-4.13.1-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1345731,
+            "MD5": "a8648c5436c9a3d551f6a2904eca904e",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/lambdynamiclights-4.13.1-26.3.jar"
+          }
+        },
+        {
+          "id": "lithostitched-2.0.8-fabric-26.3:26.3",
+          "name": "lithostitched-2.0.8-fabric-26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1056586,
+            "MD5": "c2aa2e49363818cb24f778c03a560b60",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/lithostitched-2.0.8-fabric-26.3.jar"
+          }
+        },
+        {
           "id": "mezz_config-26.3-fabric-0.7.3:26.3",
           "name": "mezz_config-26.3-fabric-0.7.3",
           "type": "FabricMod",
@@ -501,73 +611,133 @@
           }
         },
         {
-          "id": "Mo-Bends-Mod-Fabric-26.3:26.3",
-          "name": "Mo-Bends-Mod-Fabric-26.3",
+          "id": "midnightlib-fabric-1.10.1+26.3:26.3",
+          "name": "midnightlib-fabric-1.10.1+26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 1829590,
-            "MD5": "a3beb182f06c13101a0970df7150c15b",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/Mo-Bends-Mod-Fabric-26.3.jar"
+            "size": 66720,
+            "MD5": "71ada6d05988378162961d8b33b574f5",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/midnightlib-fabric-1.10.1%2B26.3.jar"
           }
         },
         {
-          "id": "mocreatures-fabric-26.3.0-26.3:26.3",
-          "name": "mocreatures-fabric-26.3.0-26.3",
+          "id": "mo-bends-skaffy-26.3-1.2:26.3",
+          "name": "mo-bends-skaffy-26.3-1.2",
           "type": "FabricMod",
           "artifact": {
-            "size": 21340838,
-            "MD5": "3bcd7c798bda481d68352375bd64823b",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/mocreatures-fabric-26.3.0-26.3.jar"
+            "size": 349519,
+            "MD5": "ba7e975890e2fdc8bfc6595896edbadb",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/mo-bends-skaffy-26.3-1.2.jar"
           }
         },
         {
-          "id": "PlayerAnimationLibMerged-1.3.0-mc.26.x:26.3",
-          "name": "PlayerAnimationLibMerged-1.3.0-mc.26.x",
+          "id": "modmenu-21.0.3:26.3",
+          "name": "modmenu-21.0.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 1495813,
-            "MD5": "96d1c9b32b0cdfa4b096a72329c6e23b",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/PlayerAnimationLibMerged-1.3.0-mc.26.x.jar"
+            "size": 864145,
+            "MD5": "f5e2d27cbfc86376dbc36aa5f9dba4eb",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/modmenu-21.0.3.jar"
           }
         },
         {
-          "id": "playerrevive-fabric-2.1.3-26.3:26.3",
-          "name": "playerrevive-fabric-2.1.3-26.3",
+          "id": "naturalist-2.0.7-fabric-26.3:26.3",
+          "name": "naturalist-2.0.7-fabric-26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 5320165,
-            "MD5": "1c8065665cbe98f4f2d9837b8eae5f60",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/playerrevive-fabric-2.1.3-26.3.jar"
+            "size": 11406776,
+            "MD5": "fa9bbb94eae77b610a73af87a5152354",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/naturalist-2.0.7-fabric-26.3.jar"
           }
         },
         {
-          "id": "pulse-trims-1.0.3-fabric-26.3:26.3",
-          "name": "pulse-trims-1.0.3-fabric-26.3",
+          "id": "NewOresAndArmors-fabric-26.3-7.0.0:26.3",
+          "name": "NewOresAndArmors-fabric-26.3-7.0.0",
           "type": "FabricMod",
           "artifact": {
-            "size": 97174,
-            "MD5": "f20eb37297f5623287f6c888a84424a3",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/pulse-trims-1.0.3-fabric-26.3.jar"
+            "size": 1855656,
+            "MD5": "2caf82d3daebb34107765fc98415e04c",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/NewOresAndArmors-fabric-26.3-7.0.0.jar"
           }
         },
         {
-          "id": "ranged_weapon_api-fabric-4.0.0+26.3:26.3",
-          "name": "ranged_weapon_api-fabric-4.0.0+26.3",
+          "id": "notenoughanimations-fabric-1.12.8-mc26.3:26.3",
+          "name": "notenoughanimations-fabric-1.12.8-mc26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 158362,
-            "MD5": "9a98d833b6623bca057cdb0d4c71420c",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ranged_weapon_api-fabric-4.0.0%2B26.3.jar"
+            "size": 1869541,
+            "MD5": "470e0efaf21644e19d1ae685540fd937",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/notenoughanimations-fabric-1.12.8-mc26.3.jar"
           }
         },
         {
-          "id": "remnant_mobs-fabric-26.3-3.2.1:26.3",
-          "name": "remnant_mobs-fabric-26.3-3.2.1",
+          "id": "paladins-fabric-3.1.4.1+26.3:26.3",
+          "name": "paladins-fabric-3.1.4.1+26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 573759,
-            "MD5": "7f779dfe7d761570ffbbeb458ba73013",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/remnant_mobs-fabric-26.3-3.2.1.jar"
+            "size": 3139847,
+            "MD5": "36cba924c8097dc37498f57db44ce479",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/paladins-fabric-3.1.4.1%2B26.3.jar"
+          }
+        },
+        {
+          "id": "PlayerAnimationLibMerged-1.3.1+mc.26.x:26.3",
+          "name": "PlayerAnimationLibMerged-1.3.1+mc.26.x",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1496932,
+            "MD5": "8193e7c1839b36580b957e1e927f4902",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar"
+          }
+        },
+        {
+          "id": "rechiseled-1.3.0-fabric-mc26.3:26.3",
+          "name": "rechiseled-1.3.0-fabric-mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 14219588,
+            "MD5": "b3933396bb5f1b0486f6e3151ce19289",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/rechiseled-1.3.0-fabric-mc26.3.jar"
+          }
+        },
+        {
+          "id": "repurposed_structures-7.8.6+26.3-fabric:26.3",
+          "name": "repurposed_structures-7.8.6+26.3-fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 8917650,
+            "MD5": "be47496d546cdb89d0faf319fbc5a118",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/repurposed_structures-7.8.6%2B26.3-fabric.jar"
+          }
+        },
+        {
+          "id": "ResourcefulConfig-6.0.2:26.3",
+          "name": "ResourcefulConfig-6.0.2",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 444092,
+            "MD5": "f9817fe0bf73467af9c00eeaee420550",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ResourcefulConfig-6.0.2.jar"
+          }
+        },
+        {
+          "id": "ResourcefulLib-6.0.1:26.3",
+          "name": "ResourcefulLib-6.0.1",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 458351,
+            "MD5": "d4e76949adf6fe78d54d46ec8bf8b9f2",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ResourcefulLib-6.0.1.jar"
+          }
+        },
+        {
+          "id": "runes-fabric-1.3.2+26.3:26.3",
+          "name": "runes-fabric-1.3.2+26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 386519,
+            "MD5": "08d952f17498f5056132100cf45052a1",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/runes-fabric-1.3.2%2B26.3.jar"
           }
         },
         {
@@ -581,33 +751,23 @@
           }
         },
         {
-          "id": "skinlayers3d-fabric-1.12.0-mc26.3:26.3",
-          "name": "skinlayers3d-fabric-1.12.0-mc26.3",
+          "id": "sit-fabric-26.1.1-1.5.1:26.3",
+          "name": "sit-fabric-26.1.1-1.5.1",
           "type": "FabricMod",
           "artifact": {
-            "size": 1892876,
-            "MD5": "43bb3fe49bc88778e7fd314dbd225ddd",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/skinlayers3d-fabric-1.12.0-mc26.3.jar"
+            "size": 71100,
+            "MD5": "63afc80c5202cfd131abcf5d4cbfd45a",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/sit-fabric-26.1.1-1.5.1.jar"
           }
         },
         {
-          "id": "smartbrainlib-fabric-26.3-2.0.3:26.3",
-          "name": "smartbrainlib-fabric-26.3-2.0.3",
+          "id": "sodium-fabric-0.9.3+mc26.3:26.3",
+          "name": "sodium-fabric-0.9.3+mc26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 518085,
-            "MD5": "d23a7722345a32f33ce3371ba5fb0cc0",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/smartbrainlib-fabric-26.3-2.0.3.jar"
-          }
-        },
-        {
-          "id": "sodium-fabric-0.9.2+mc26.3:26.3",
-          "name": "sodium-fabric-0.9.2+mc26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1908068,
-            "MD5": "cdb88a33f405f700021f24274e2ab852",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/sodium-fabric-0.9.2%2Bmc26.3.jar"
+            "size": 1914989,
+            "MD5": "443db4af267a272cc6cd57cc75347d5b",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/sodium-fabric-0.9.3%2Bmc26.3.jar"
           }
         },
         {
@@ -631,23 +791,53 @@
           }
         },
         {
-          "id": "TerraBlender-fabric-26.3-26.3.0.0.9:26.3",
-          "name": "TerraBlender-fabric-26.3-26.3.0.0.9",
+          "id": "StageBox-Mod-1.3.0-Fabric-26.3:26.3",
+          "name": "StageBox-Mod-1.3.0-Fabric-26.3",
           "type": "FabricMod",
           "artifact": {
-            "size": 358202,
-            "MD5": "310a79696ae06b2049c29f1689c86db1",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/TerraBlender-fabric-26.3-26.3.0.0.9.jar"
+            "size": 1979080,
+            "MD5": "6bfd7d556fbd12fd80ea6826efb3ca85",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/StageBox-Mod-1.3.0-Fabric-26.3.jar"
           }
         },
         {
-          "id": "theabyss-fabric-1.1.0:26.3",
-          "name": "theabyss-fabric-1.1.0",
+          "id": "strawberrylib-fabric-26.3-r2:26.3",
+          "name": "strawberrylib-fabric-26.3-r2",
           "type": "FabricMod",
           "artifact": {
-            "size": 62618531,
-            "MD5": "70c3056506ce2f370897673603237d70",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/theabyss-fabric-1.1.0.jar"
+            "size": 1037555,
+            "MD5": "d0429327120f312bdfc105b41e575730",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/strawberrylib-fabric-26.3-r2.jar"
+          }
+        },
+        {
+          "id": "structure_pool_api-fabric-1.3.0+26.3:26.3",
+          "name": "structure_pool_api-fabric-1.3.0+26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 127264,
+            "MD5": "74def9264ada44df961db1a4023aad21",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/structure_pool_api-fabric-1.3.0%2B26.3.jar"
+          }
+        },
+        {
+          "id": "supermartijn642configlib-1.1.8a-fabric-mc26.3:26.3",
+          "name": "supermartijn642configlib-1.1.8a-fabric-mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 206151,
+            "MD5": "849e247379278fa8e236ce0c7aff0c50",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/supermartijn642configlib-1.1.8a-fabric-mc26.3.jar"
+          }
+        },
+        {
+          "id": "supermartijn642corelib-1.1.29-fabric-mc26.3:26.3",
+          "name": "supermartijn642corelib-1.1.29-fabric-mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 718121,
+            "MD5": "8d9587f9bab79a85d85bb8053c73e3b7",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/supermartijn642corelib-1.1.29-fabric-mc26.3.jar"
           }
         },
         {
@@ -661,23 +851,43 @@
           }
         },
         {
-          "id": "travelersbackpack-fabric-26.3-11.4.7:26.3",
-          "name": "travelersbackpack-fabric-26.3-11.4.7",
+          "id": "travelersbackpack-fabric-26.3-11.4.8:26.3",
+          "name": "travelersbackpack-fabric-26.3-11.4.8",
           "type": "FabricMod",
           "artifact": {
-            "size": 1586259,
-            "MD5": "678a9ddcfab39bfb7127ba0fd8d5f4d3",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/travelersbackpack-fabric-26.3-11.4.7.jar"
+            "size": 1587975,
+            "MD5": "62ecf448aefa665cb1995cacc12440fa",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/travelersbackpack-fabric-26.3-11.4.8.jar"
           }
         },
         {
-          "id": "unbound-fabric-26.3-0.18.0:26.3",
-          "name": "unbound-fabric-26.3-0.18.0",
+          "id": "trinkets-4_2_1_26_3_patched:26.3",
+          "name": "trinkets-4_2_1_26_3_patched",
           "type": "FabricMod",
           "artifact": {
-            "size": 37788717,
-            "MD5": "81cb4121133a039d3379dbec3bcff79d",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/unbound-fabric-26.3-0.18.0.jar"
+            "size": 663874,
+            "MD5": "9cad7f7b6dd91b3a253d2ddd89fdf67f",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/trinkets-4_2_1_26_3_patched.jar"
+          }
+        },
+        {
+          "id": "twilightforest-26.3.0-4.11.4066-universal:26.3",
+          "name": "twilightforest-26.3.0-4.11.4066-universal",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 26389045,
+            "MD5": "2092fe6bd7057fcdc7015db4b2f1b8f5",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/twilightforest-26.3.0-4.11.4066-universal.jar"
+          }
+        },
+        {
+          "id": "unbound-fabric-26.3-0.18.3:26.3",
+          "name": "unbound-fabric-26.3-0.18.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 40484760,
+            "MD5": "c0de2457a679192e61754f9ebb1d9cbe",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/unbound-fabric-26.3-0.18.3.jar"
           }
         },
         {
@@ -698,6 +908,16 @@
             "size": 1262628,
             "MD5": "11d1db3a05ed97a5888ac448e51cd7d4",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/waystones-fabric-26.3-26.3.0.4.jar"
+          }
+        },
+        {
+          "id": "wizards-fabric-3.1.4+26.3:26.3",
+          "name": "wizards-fabric-3.1.4+26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 4570044,
+            "MD5": "1877a1e3d1f8f688f4dd2de0dc2a7691",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/wizards-fabric-3.1.4%2B26.3.jar"
           }
         },
         {
