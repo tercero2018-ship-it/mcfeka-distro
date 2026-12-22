@@ -401,13 +401,13 @@
           }
         },
         {
-          "id": "EyesInTheDarkness-1.12.0-26.3-fix2:26.3",
-          "name": "EyesInTheDarkness-1.12.0-26.3-fix2",
+          "id": "EyesInTheDarkness-1.12.0-26.3-fix3:26.3",
+          "name": "EyesInTheDarkness-1.12.0-26.3-fix3",
           "type": "FabricMod",
           "artifact": {
-            "size": 271707,
-            "MD5": "5faffb10c4888881f2c281f1f33fcd10",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/EyesInTheDarkness-1.12.0-26.3-fix2.jar"
+            "size": 271708,
+            "MD5": "9e650125a85ed2472dad45cd3a1367e4",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/EyesInTheDarkness-1.12.0-26.3-fix3.jar"
           }
         },
         {
@@ -598,6 +598,16 @@
             "size": 1056586,
             "MD5": "c2aa2e49363818cb24f778c03a560b60",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/lithostitched-2.0.8-fabric-26.3.jar"
+          }
+        },
+        {
+          "id": "lootr-fabric-26.3-1.25.42.124:26.3",
+          "name": "lootr-fabric-26.3-1.25.42.124",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1583342,
+            "MD5": "8405fb6c8dc5a2c0ee1b5e155efd421d",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/lootr-fabric-26.3-1.25.42.124.jar"
           }
         },
         {
