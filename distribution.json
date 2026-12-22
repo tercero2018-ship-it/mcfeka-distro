@@ -171,6 +171,16 @@
           }
         },
         {
+          "id": "bobby-5.2.17+mc26.3:26.3",
+          "name": "bobby-5.2.17+mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 867786,
+            "MD5": "700f3b9efdff7c2ab2c73b3d0f8109cc",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/bobby-5.2.17%2Bmc26.3.jar"
+          }
+        },
+        {
           "id": "bosses_of_mass_destruction-26.3-fabric-1.3.0:26.3",
           "name": "bosses_of_mass_destruction-26.3-fabric-1.3.0",
           "type": "FabricMod",
@@ -401,13 +411,13 @@
           }
         },
         {
-          "id": "EyesInTheDarkness-1.12.0-26.3-fix3:26.3",
-          "name": "EyesInTheDarkness-1.12.0-26.3-fix3",
+          "id": "EyesInTheDarkness-1.12.0-26.3-fix4:26.3",
+          "name": "EyesInTheDarkness-1.12.0-26.3-fix4",
           "type": "FabricMod",
           "artifact": {
-            "size": 271708,
-            "MD5": "9e650125a85ed2472dad45cd3a1367e4",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/EyesInTheDarkness-1.12.0-26.3-fix3.jar"
+            "size": 274086,
+            "MD5": "bb13005595446bac29b2edc4d7b1fc5b",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/EyesInTheDarkness-1.12.0-26.3-fix4.jar"
           }
         },
         {
