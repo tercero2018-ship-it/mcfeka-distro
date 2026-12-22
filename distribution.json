@@ -621,6 +621,16 @@
           }
         },
         {
+          "id": "malisisdoorsreforged-fabric-26.3-1.0.8:26.3",
+          "name": "malisisdoorsreforged-fabric-26.3-1.0.8",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 5464554,
+            "MD5": "8c0ba1bd715d536a5154b239b2eb66d6",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/malisisdoorsreforged-fabric-26.3-1.0.8.jar"
+          }
+        },
+        {
           "id": "mezz_config-26.3-fabric-0.7.3:26.3",
           "name": "mezz_config-26.3-fabric-0.7.3",
           "type": "FabricMod",
