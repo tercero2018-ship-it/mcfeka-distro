@@ -201,13 +201,13 @@
           }
         },
         {
-          "id": "chaosgravestone-fabric-26.3-1.1.0:26.3",
-          "name": "chaosgravestone-fabric-26.3-1.1.0",
+          "id": "chaosgravestone-fabric-26.3-1.1.0-dragonproof:26.3",
+          "name": "chaosgravestone-fabric-26.3-1.1.0-dragonproof",
           "type": "FabricMod",
           "artifact": {
-            "size": 250071,
-            "MD5": "8dda6d5d43fe5dd9c0a5256c2fd5c0a0",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/chaosgravestone-fabric-26.3-1.1.0.jar"
+            "size": 244045,
+            "MD5": "3964267cbd47d0026ae448c2b63b3ce8",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/chaosgravestone-fabric-26.3-1.1.0-dragonproof.jar"
           }
         },
         {
