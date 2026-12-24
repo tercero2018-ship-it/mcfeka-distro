@@ -351,6 +351,26 @@
           }
         },
         {
+          "id": "easy_npc_config_ui-fabric-26.3-7.24.0:26.3",
+          "name": "easy_npc_config_ui-fabric-26.3-7.24.0",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 945177,
+            "MD5": "e2254e4026f07dc12a4557f81966a795",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/easy_npc_config_ui-fabric-26.3-7.24.0.jar"
+          }
+        },
+        {
+          "id": "easy_npc-fabric-26.3-7.24.0:26.3",
+          "name": "easy_npc-fabric-26.3-7.24.0",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2926720,
+            "MD5": "b90c42e204c865e2ec41472e61fafd0b",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/easy_npc-fabric-26.3-7.24.0.jar"
+          }
+        },
+        {
           "id": "eating-animation-fork-26.3-6.0.1:26.3",
           "name": "eating-animation-fork-26.3-6.0.1",
           "type": "FabricMod",
@@ -528,16 +548,6 @@
             "size": 3233440,
             "MD5": "59408305f4934ac4ee302babfd714a16",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/iris-fabric-1.12.3%2Bmc26.3.jar"
-          }
-        },
-        {
-          "id": "ItemsDisplayed - v1.3-26.3:26.3",
-          "name": "ItemsDisplayed - v1.3-26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 517894,
-            "MD5": "0e639c2278bf204166abb570bdc46a53",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ItemsDisplayed%20-%20v1.3-26.3.jar"
           }
         },
         {
