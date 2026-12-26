@@ -461,6 +461,16 @@
           }
         },
         {
+          "id": "ferritecore-9.0.0-fabric:26.3",
+          "name": "ferritecore-9.0.0-fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 72677,
+            "MD5": "9d96f643cfd220b75f47c94ea56ebc2a",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ferritecore-9.0.0-fabric.jar"
+          }
+        },
+        {
           "id": "ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric:26.3",
           "name": "ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric",
           "type": "FabricMod",
@@ -691,6 +701,16 @@
           }
         },
         {
+          "id": "modernfix-fabric-5.29.1-build.2+mc26.3:26.3",
+          "name": "modernfix-fabric-5.29.1-build.2+mc26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1167611,
+            "MD5": "c6e4ab5085ae30240a5e85ad1b0f43ea",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/modernfix-fabric-5.29.1-build.2%2Bmc26.3.jar"
+          }
+        },
+        {
           "id": "modmenu-21.0.3:26.3",
           "name": "modmenu-21.0.3",
           "type": "FabricMod",
@@ -748,6 +768,16 @@
             "size": 1496932,
             "MD5": "8193e7c1839b36580b957e1e927f4902",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar"
+          }
+        },
+        {
+          "id": "polymorph_plus-fabric-1.6.2-26.3.0:26.3",
+          "name": "polymorph_plus-fabric-1.6.2-26.3.0",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 433812,
+            "MD5": "f02e5386c995742734bf2dfbf2a57103",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/polymorph_plus-fabric-1.6.2-26.3.0.jar"
           }
         },
         {
