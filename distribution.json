@@ -471,13 +471,13 @@
           }
         },
         {
-          "id": "friendsandfoes-fabric-5.0.9-mc26.3:26.3",
-          "name": "friendsandfoes-fabric-5.0.9-mc26.3",
+          "id": "friendsandfoes-fabric-5_0_9-mc26_3-arclightfix:26.3",
+          "name": "friendsandfoes-fabric-5_0_9-mc26_3-arclightfix",
           "type": "FabricMod",
           "artifact": {
-            "size": 4441771,
-            "MD5": "b62cc7942c5af68cfefd759bd4894980",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/friendsandfoes-fabric-5.0.9-mc26.3.jar"
+            "size": 4418746,
+            "MD5": "7186d27ad445a5233de6134f1bb2e659",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/friendsandfoes-fabric-5_0_9-mc26_3-arclightfix.jar"
           }
         },
         {
