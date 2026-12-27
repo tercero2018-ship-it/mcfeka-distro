@@ -141,6 +141,16 @@
           }
         },
         {
+          "id": "artifacts-fabric-15.1.3-26.3.port:26.3",
+          "name": "artifacts-fabric-15.1.3-26.3.port",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1540559,
+            "MD5": "bcf83bde8979bbfddd39f7f57e16472a",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/artifacts-fabric-15.1.3-26.3.port.jar"
+          }
+        },
+        {
           "id": "balm-fabric-26.3-26.3.0.4:26.3",
           "name": "balm-fabric-26.3-26.3.0.4",
           "type": "FabricMod",
@@ -721,6 +731,16 @@
           }
         },
         {
+          "id": "mutantmonsters-v26.3.4-mc26.3.x-fabric:26.3",
+          "name": "mutantmonsters-v26.3.4-mc26.3.x-fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1369782,
+            "MD5": "af45abb2ed09d2cb850fd015a6a92bd2",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/mutantmonsters-v26.3.4-mc26.3.x-fabric.jar"
+          }
+        },
+        {
           "id": "naturalist-2.0.7-fabric-26.3:26.3",
           "name": "naturalist-2.0.7-fabric-26.3",
           "type": "FabricMod",
@@ -781,6 +801,16 @@
           }
         },
         {
+          "id": "puzzleslib-v26.3.19-mc26.3.x+fabric:26.3",
+          "name": "puzzleslib-v26.3.19-mc26.3.x+fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1097860,
+            "MD5": "e6954614f9cb29982c961368f44f572d",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/puzzleslib-v26.3.19-mc26.3.x%2Bfabric.jar"
+          }
+        },
+        {
           "id": "rechiseled-1.3.0-fabric-mc26.3:26.3",
           "name": "rechiseled-1.3.0-fabric-mc26.3",
           "type": "FabricMod",
@@ -788,6 +818,16 @@
             "size": 14219588,
             "MD5": "b3933396bb5f1b0486f6e3151ce19289",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/rechiseled-1.3.0-fabric-mc26.3.jar"
+          }
+        },
+        {
+          "id": "remnant_mobs-fabric-26.3-3.4.0:26.3",
+          "name": "remnant_mobs-fabric-26.3-3.4.0",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 587930,
+            "MD5": "8ecdf8aefd39aa5094c118309524cf16",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/remnant_mobs-fabric-26.3-3.4.0.jar"
           }
         },
         {
@@ -978,6 +1018,16 @@
             "size": 40484760,
             "MD5": "c0de2457a679192e61754f9ebb1d9cbe",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/unbound-fabric-26.3-0.18.3.jar"
+          }
+        },
+        {
+          "id": "visualworkbench-v26.3.0-mc26.3.x+fabric:26.3",
+          "name": "visualworkbench-v26.3.0-mc26.3.x+fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 64535,
+            "MD5": "39e9873941b0d51d01080484c42d6581",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/visualworkbench-v26.3.0-mc26.3.x%2Bfabric.jar"
           }
         },
         {
