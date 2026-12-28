@@ -231,16 +231,6 @@
           }
         },
         {
-          "id": "ChaosGravestone-TravelersBackpack-Compat-1.0.0+1.26.3:26.3",
-          "name": "ChaosGravestone-TravelersBackpack-Compat-1.0.0+1.26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 4051,
-            "MD5": "dd969b80e47d2bd9b9731d0c962398a5",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/ChaosGravestone-TravelersBackpack-Compat-1.0.0%2B1.26.3.jar"
-          }
-        },
-        {
           "id": "chococraft-26.3-fabric-0.18.0-mutation-fix:26.3",
           "name": "chococraft-26.3-fabric-0.18.0-mutation-fix",
           "type": "FabricMod",
@@ -271,13 +261,13 @@
           }
         },
         {
-          "id": "collective-26.3.0-9.6:26.3",
-          "name": "collective-26.3.0-9.6",
+          "id": "collective-26.3.0-9.8:26.3",
+          "name": "collective-26.3.0-9.8",
           "type": "FabricMod",
           "artifact": {
-            "size": 1835868,
-            "MD5": "a9abd8140ef7605cac5037fa098b522c",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/collective-26.3.0-9.6.jar"
+            "size": 1843084,
+            "MD5": "c4585e86766f7f8e42e59da98fecd1a4",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/collective-26.3.0-9.8.jar"
           }
         },
         {
@@ -341,13 +331,13 @@
           }
         },
         {
-          "id": "doubledoors-26.3.0-7.5:26.3",
-          "name": "doubledoors-26.3.0-7.5",
+          "id": "doubledoors-26.3.0-7.6:26.3",
+          "name": "doubledoors-26.3.0-7.6",
           "type": "FabricMod",
           "artifact": {
-            "size": 71619,
-            "MD5": "3e193c86c1f136e4eee79188b7eac134",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/doubledoors-26.3.0-7.5.jar"
+            "size": 71480,
+            "MD5": "0cc3b0887594fe477ee27c322f761eb0",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/doubledoors-26.3.0-7.6.jar"
           }
         },
         {
