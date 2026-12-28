@@ -611,6 +611,26 @@
           }
         },
         {
+          "id": "justzoom_fabric_3.1.0_MC_26.3:26.3",
+          "name": "justzoom_fabric_3.1.0_MC_26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 793627,
+            "MD5": "04e5c539dc2f5bf86151f5b2a0b026f5",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/justzoom_fabric_3.1.0_MC_26.3.jar"
+          }
+        },
+        {
+          "id": "konkrete_fabric_1.11.1_MC_26.3:26.3",
+          "name": "konkrete_fabric_1.11.1_MC_26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1214374,
+            "MD5": "2597957c5a4b09a8c369c86517aeb16f",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/konkrete_fabric_1.11.1_MC_26.3.jar"
+          }
+        },
+        {
           "id": "lambdynamiclights-4.13.1-26.3:26.3",
           "name": "lambdynamiclights-4.13.1-26.3",
           "type": "FabricMod",
