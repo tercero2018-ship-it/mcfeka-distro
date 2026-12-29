@@ -591,13 +591,13 @@
           }
         },
         {
-          "id": "jenny-mod-1.1.0+26.3:26.3",
-          "name": "jenny-mod-1.1.0+26.3",
+          "id": "jenny-mod-1.1.0+26.3-trade-villages-fix:26.3",
+          "name": "jenny-mod-1.1.0+26.3-trade-villages-fix",
           "type": "FabricMod",
           "artifact": {
-            "size": 25393346,
-            "MD5": "4ecccc3a5c0b24055986094c78550cb5",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/jenny-mod-1.1.0%2B26.3.jar"
+            "size": 25390069,
+            "MD5": "9581cc6663d24ee40fb2d4cd8b975de5",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/jenny-mod-1.1.0%2B26.3-trade-villages-fix.jar"
           }
         },
         {
