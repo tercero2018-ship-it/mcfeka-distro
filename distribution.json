@@ -71,6 +71,16 @@
           }
         },
         {
+          "id": "Advanced-Tube-Transport-fabric-26.3-1.0.1-compat:26.3",
+          "name": "Advanced-Tube-Transport-fabric-26.3-1.0.1-compat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 679268,
+            "MD5": "b51e6bc22b6ceac0ecdfa9bec2cc2a08",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/Advanced-Tube-Transport-fabric-26.3-1.0.1-compat.jar"
+          }
+        },
+        {
           "id": "AdvancementPlaques-26.3-fabric-1.7.3:26.3",
           "name": "AdvancementPlaques-26.3-fabric-1.7.3",
           "type": "FabricMod",
@@ -518,16 +528,6 @@
             "size": 1191230,
             "MD5": "54885c7a0bed961dc9f2219fd2790370",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/geckolib-fabric-26.3-5.5.7.jar"
-          }
-        },
-        {
-          "id": "graveyard-FABRIC-4.0.0+mc26.3:26.3",
-          "name": "graveyard-FABRIC-4.0.0+mc26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 11132850,
-            "MD5": "60b0dc806a4433eb60dda5b07584cf07",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/graveyard-FABRIC-4.0.0%2Bmc26.3.jar"
           }
         },
         {
