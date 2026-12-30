@@ -141,6 +141,16 @@
           }
         },
         {
+          "id": "architectury-fabric-22.1.9:26.3",
+          "name": "architectury-fabric-22.1.9",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 653704,
+            "MD5": "c5d6fa8e98c097fc15942e9900326fac",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/architectury-fabric-22.1.9.jar"
+          }
+        },
+        {
           "id": "armor_model_api-fabric-1.1.2+26.3:26.3",
           "name": "armor_model_api-fabric-1.1.2+26.3",
           "type": "FabricMod",
@@ -331,16 +341,6 @@
           }
         },
         {
-          "id": "decocraft-4.0.6-26.3-fabric:26.3",
-          "name": "decocraft-4.0.6-26.3-fabric",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 17975465,
-            "MD5": "472ad9dc67e1aaaee886e00237d72a37",
-            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/decocraft-4.0.6-26.3-fabric.jar"
-          }
-        },
-        {
           "id": "doubledoors-26.3.0-7.6:26.3",
           "name": "doubledoors-26.3.0-7.6",
           "type": "FabricMod",
@@ -348,6 +348,16 @@
             "size": 71480,
             "MD5": "0cc3b0887594fe477ee27c322f761eb0",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/doubledoors-26.3.0-7.6.jar"
+          }
+        },
+        {
+          "id": "DungeonsArise-26.3-2.1.71-fabric-compat:26.3",
+          "name": "DungeonsArise-26.3-2.1.71-fabric-compat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 11832663,
+            "MD5": "6606b47dc562e37db43984fa9f877f40",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/DungeonsArise-26.3-2.1.71-fabric-compat.jar"
           }
         },
         {
@@ -398,6 +408,16 @@
             "size": 2250010,
             "MD5": "1ac53e1e7444efcf1d461123e6fdf60f",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/Ecologics-NeoFab-26.3-2.7.5.jar"
+          }
+        },
+        {
+          "id": "eeeabsmobs-26.3-1.0.4-fabric-compat:26.3",
+          "name": "eeeabsmobs-26.3-1.0.4-fabric-compat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 29235084,
+            "MD5": "e4746e221f101eb1b353700045353721",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/eeeabsmobs-26.3-1.0.4-fabric-compat.jar"
           }
         },
         {
@@ -528,6 +548,16 @@
             "size": 1191230,
             "MD5": "54885c7a0bed961dc9f2219fd2790370",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/geckolib-fabric-26.3-5.5.7.jar"
+          }
+        },
+        {
+          "id": "hangglider-v26.3.0-mc26.3.x+fabric:26.3",
+          "name": "hangglider-v26.3.0-mc26.3.x+fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 112035,
+            "MD5": "87408ce40f8f847e509b3e3849bbeaa8",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/hangglider-v26.3.0-mc26.3.x%2Bfabric.jar"
           }
         },
         {
@@ -748,6 +778,16 @@
             "size": 864145,
             "MD5": "f5e2d27cbfc86376dbc36aa5f9dba4eb",
             "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/modmenu-21.0.3.jar"
+          }
+        },
+        {
+          "id": "MowziesMobs-Fabric-26.3-unofficial:26.3",
+          "name": "MowziesMobs-Fabric-26.3-unofficial",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 36099218,
+            "MD5": "338a049ade0e5a491bb23a04dcf38599",
+            "url": "https://raw.githubusercontent.com/tercero2018-ship-it/mcfeka-distro/main/mods/MowziesMobs-Fabric-26.3-unofficial.jar"
           }
         },
         {
